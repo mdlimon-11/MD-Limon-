@@ -1,0 +1,7 @@
+{
+  "name": "Vocalize AI - Text-to-Voice Generator",
+  "description": "A professional AI-powered text-to-voice platform with natural voices, emotion control, and content creation tools.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
